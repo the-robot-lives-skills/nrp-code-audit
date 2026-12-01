@@ -8,7 +8,7 @@ description: Executable run plan auditing a repo, module, or PR like a staff eng
 An executable run plan that turns the **code-auditor** skill's review workflow into a
 gated audit run: scope frozen up front, seven dimensions swept into a findings register,
 evidence re-verified, and a mechanical ship/no-ship verdict at the end. The manifest
-(`plan.yaml`, `noizu.run-plan/v1`) is normative — this file orients; the runner executes
+(`plan.yaml`, `nrp.run-plan/v1`) is normative — this file orients; the runner executes
 from the manifest.
 
 ## The audit arc (30 seconds)
